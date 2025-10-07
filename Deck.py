@@ -2,6 +2,7 @@ from colorama import init as colorama_init
 from colorama import Fore, Back
 from colorama import Style
 colorama_init()
+#edit
 
 DA = {"Value": 1, "Suit": "D", "Image": [" ____________ ", f"|{Back.WHITE}{Fore.LIGHTRED_EX}A           {Style.RESET_ALL}|", f"|{Back.WHITE}            {Style.RESET_ALL}|", f"|{Back.WHITE}     {Fore.LIGHTRED_EX}/\\     {Style.RESET_ALL}|", f"|{Back.WHITE}    {Fore.LIGHTRED_EX}/  \\    {Style.RESET_ALL}|", f"|{Back.WHITE}   {Fore.LIGHTRED_EX}/    \\   {Style.RESET_ALL}|", f"|{Back.WHITE}   {Fore.LIGHTRED_EX}\\    /   {Style.RESET_ALL}|", f"|{Back.WHITE}    {Fore.LIGHTRED_EX}\\  /    {Style.RESET_ALL}|", f"|{Back.WHITE}     {Fore.LIGHTRED_EX}\\/     {Style.RESET_ALL}|", f"|{Back.WHITE}            {Style.RESET_ALL}|", f"|{Back.WHITE}           {Fore.LIGHTRED_EX}A{Style.RESET_ALL}|", " ‾‾‾‾‾‾‾‾‾‾‾‾ "]}
 D2 = {"Value": 2, "Suit": "D", "Image": [" ____________ ", f"|{Back.WHITE}{Fore.LIGHTRED_EX}2           {Style.RESET_ALL}|", f"|{Back.WHITE}            {Style.RESET_ALL}|", f"|{Back.WHITE}     {Fore.LIGHTRED_EX}/\\     {Style.RESET_ALL}|", f"|{Back.WHITE}     {Fore.LIGHTRED_EX}\\/     {Style.RESET_ALL}|", f"|{Back.WHITE}            {Style.RESET_ALL}|", f"|{Back.WHITE}            {Style.RESET_ALL}|", f"|{Back.WHITE}     {Fore.LIGHTRED_EX}/\\     {Style.RESET_ALL}|", f"|{Back.WHITE}     {Fore.LIGHTRED_EX}\\/     {Style.RESET_ALL}|", f"|{Back.WHITE}            {Style.RESET_ALL}|", f"|{Back.WHITE}           {Fore.LIGHTRED_EX}2{Style.RESET_ALL}|", " ‾‾‾‾‾‾‾‾‾‾‾‾ "]}
